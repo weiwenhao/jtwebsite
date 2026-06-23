@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandLogo } from "@/components/brand-logo";
+import { buttonVariants } from "@/components/ui/button";
 import { siteConfig } from "../lib/site";
 
 export function SiteHeader() {
@@ -14,6 +15,14 @@ export function SiteHeader() {
           <BrandLogo />
           <strong className="text-base font-semibold tracking-tight">{siteConfig.name}</strong>
         </Link>
+        <a
+          href={siteConfig.subscribeUrl}
+          target="_blank"
+          rel="noreferrer"
+          className={buttonVariants({ size: "sm" })}
+        >
+          去订阅
+        </a>
       </div>
     </header>
   );

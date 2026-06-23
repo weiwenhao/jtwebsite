@@ -2,6 +2,7 @@ const fallbackSiteUrl = "https://book.nature-lang.cn";
 const appStoreUrl =
   "https://apps.apple.com/cn/app/%E9%9D%99%E5%90%AC-%E5%A4%9A%E8%A7%92%E8%89%B2%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%90%AC%E4%B9%A6/id6760906009";
 const androidDownloadUrl = "https://www.pgyer.com/jingting";
+const subscribeUrl = "https://pay.ldxp.cn/item/gm2lzd";
 
 function normalizeUrl(value: string | undefined, fallback: string) {
   const trimmed = String(value ?? "").trim();
@@ -21,6 +22,7 @@ export const siteConfig = {
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "wwhacker@qq.com",
   appStoreUrl,
   androidDownloadUrl,
+  subscribeUrl,
   companyName: "静静听书",
 };
 
